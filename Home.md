@@ -1,6 +1,6 @@
 Initial specs for application
 
-1. "Register" as user - using github or some other authentication system is fine
+1. ~~"Register" as user - using github or some other authentication system is fine~~ Completed - CRT
 
 2. As a user, be able to edit a personal profile with information about myself as a developer
 
