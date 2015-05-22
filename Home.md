@@ -2,13 +2,13 @@ Initial specs for application
 
 1. ~~"Register" as user - using github or some other authentication system is fine~~ Completed - CRT
 
-2. As a user, be able to edit a personal profile with information about myself as a developer
+2. ~~As a user, be able to edit a personal profile with information about myself as a developer~~ Completed - CRT
 
-3. Be able to "tag" myself with things I know and things I'd like to learn
+3. ~~Be able to "tag" myself with things I know and things I'd like to learn~~ Completed - CRT
 
-4. Be able to choose if I want to mentor, if I want to find an apprentice
+4. ~~Be able to choose if I want to mentor, if I want to find an apprentice~~ Completed - CRT
 
-5. Search for mentors who have things I want to learn, search for apprentices who want to learn things I know
+5. ~~Search for mentors who have things I want to learn, search for apprentices who want to learn things I know~~ Completed - CRT
 
 6. Have private messaging available to those mentors or apprentices
 
